@@ -1,0 +1,294 @@
+/* Main Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #14ae5c;
+  height: 70px;
+  padding: 0rem 2rem;
+  padding-right: 10rem;
+  color: #ffffff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar-item {
+  position: relative;
+  margin: 0 0.5rem;
+}
+
+/* Navbar Links */
+.navbar-link {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  gap: 0.5rem;
+  font-size: 1.7rem;
+}
+
+.dropdown-link,
+.nested-dropdown-link {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  color: #000000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.navbar-link:hover,
+.dropdown-link:hover,
+.nested-dropdown-link:hover {
+  background-color: #d4edda;
+  color: #2b8a3e;
+  font-size: 1.5rem;
+}
+
+/* Dropdown Menus */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  min-width: 250px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1001;
+  border: 1px solid #e9ecef;
+}
+
+.nested-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: #fff;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  min-width: 250px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1002;
+  border: 1px solid #e9ecef;
+}
+
+/* Dropdown Items */
+.dropdown-item,
+.nested-dropdown-item {
+  position: relative;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+}
+
+/* Desktop Dropdown Behavior */
+@media (min-width: 992px) {
+  .navbar-item:hover > .dropdown-menu {
+    display: block;
+    animation: fadeIn 0.2s ease-out;
+  }
+
+  .dropdown-item:hover > .nested-dropdown-menu {
+    display: block;
+    animation: fadeIn 0.2s ease-out;
+  }
+}
+
+/* Mobile Menu Icon */
+.mobile-menu-icon {
+  display: none;
+  cursor: pointer;
+  font-size: 1.8rem;
+  padding: 0.5rem;
+  color: #2b8a3e;
+  background: none;
+  border: none;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 280px;
+  height: 100vh;
+  background-color: #ebfbee;
+  padding: 1.5rem;
+  transition: left 0.3s ease-in-out;
+  z-index: 1003;
+  overflow-y: auto;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.close-icon {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #2b8a3e;
+  background: none;
+  border: none;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sidebar Dropdowns */
+.sidebar-menu .dropdown-menu,
+.sidebar-menu .nested-dropdown-menu {
+  position: static;
+  background: none;
+  box-shadow: none;
+  display: none;
+  width: 100%;
+  padding-left: 1rem;
+  border: none;
+  animation: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.sidebar-menu .nested-dropdown-menu {
+  padding-left: 1.5rem;
+  border-left: 2px solid #2b8a3e;
+}
+
+.sidebar-menu .dropdown-menu.active,
+.sidebar-menu .nested-dropdown-menu.active {
+  display: block;
+  max-height: 1000px;
+}
+
+.sidebar-menu .dropdown-item,
+.sidebar-menu .nested-dropdown-item {
+  padding: 0;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1002;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Mobile Styles */
+@media (max-width: 991px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  /* Mobile dropdown links */
+  .sidebar-menu .navbar-link,
+  .sidebar-menu .dropdown-link,
+  .sidebar-menu .nested-dropdown-link {
+    padding: 0.75rem 1rem;
+    width: 100%;
+  }
+
+  /* Arrow indicators */
+  .arrow-icon {
+    margin-left: auto;
+    transition: transform 0.3s ease;
+  }
+
+  .navbar-item.active .arrow-icon,
+  .dropdown-item.active .arrow-icon {
+    transform: rotate(180deg);
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Active States */
+.navbar-item.active > .dropdown-menu,
+.dropdown-item.active > .nested-dropdown-menu {
+  display: block;
+}
+
+/* Scrollbar Styles */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

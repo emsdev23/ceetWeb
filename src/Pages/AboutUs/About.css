@@ -1,0 +1,15 @@
+.about {
+  background-image: url("../../assets/Images/aboutbackimg.png");
+}
+.aboutcontent {
+  margin-top: 5rem;
+}
+.aboutimg {
+  height: 90rem;
+}
+
+@media screen and (max-width: 991px) {
+  .aboutimg {
+    height: 70rem;
+  }
+}

@@ -1,0 +1,37 @@
+.recycling {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  margin: 3rem 2rem;
+}
+/* .img {
+  width: 100%;
+} */
+.recy {
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media screen and (max-width: 991px) {
+  .recycling {
+    display: block;
+    align-items: center;
+    justify-content: center;
+  }
+  .recy {
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+  }
+  .reimg1 {
+    width: 100%;
+  }
+  .reimg2 {
+    width: 100%;
+  }
+  .reimg3 {
+    width: 100%;
+  }
+}

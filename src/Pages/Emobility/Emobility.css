@@ -1,0 +1,45 @@
+/* .heading {
+  text-align: start;
+} */
+
+.em1 {
+  background-image: url("../../assets/Images/emback1.png");
+}
+
+.em2 {
+  background-image: url("../../assets/Images/emback2.png");
+}
+.em3 {
+  background-image: url("../../assets/Images/emback3.png");
+}
+
+.emimg1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.empara {
+  display: flex;
+  padding: 0rem 4rem;
+}
+
+@media screen and (max-width: 991px) {
+  .emimg1 {
+    width: 100%;
+  }
+
+  .emimg2 {
+    width: 80%;
+  }
+  .emimg3 {
+    width: 100%;
+  }
+  .emimg4 {
+    width: 100%;
+  }
+  .empara {
+    display: block;
+    padding: 0rem 4rem;
+  }
+}

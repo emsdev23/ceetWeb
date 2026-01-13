@@ -1,0 +1,25 @@
+.people {
+  background-image: url("../../assets/Images/peoplebackimg.png");
+  height: 100vh;
+}
+.peopledata {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  margin: 0rem 15rem;
+}
+td {
+  font-size: 3rem;
+}
+
+@media screen and (max-width: 991px) {
+  .peopledata {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0rem 0rem;
+  }
+  td {
+    font-size: 1.8rem;
+  }
+}

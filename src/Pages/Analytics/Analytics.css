@@ -1,0 +1,53 @@
+.analytics {
+  background-image: url("../../assets/Images/analyticsbacimg1.png");
+}
+.analytics2 {
+  background-image: url("../../assets/Images/analyticsbacimg2.png");
+}
+
+.anaimg1 {
+  width: 86%;
+  border: none;
+  display: flex;
+}
+.ana {
+  text-align: start;
+}
+.anaimg3 {
+  width: 80%;
+  border: none;
+  display: flex;
+}
+.imgcenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.analyticsdescription {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 991px) {
+  .EScontent {
+    padding: 10rem 1.3rem;
+  }
+
+  .analyticsdescription {
+    margin-top: -10rem;
+    display: block;
+    justify-content: center;
+    align-items: center;
+  }
+  .anaimg1 {
+    width: 100%;
+  }
+  .anaimg2 {
+    width: 100%;
+  }
+  .anaimg3 {
+    width: 100%;
+  }
+}

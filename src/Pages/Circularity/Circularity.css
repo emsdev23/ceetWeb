@@ -1,0 +1,26 @@
+.circulariry {
+  background-image: url("../../assets/Images/circularirybackimg.png");
+}
+.circularcontent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  margin: 2rem 4rem;
+}
+
+@media screen and (max-width: 991px) {
+  .circularcontent {
+    display: block;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 2rem 4rem;
+    padding: 0rem 0rem;
+  }
+
+  .circularity {
+    width: 100%;
+    margin-top: 3rem;
+  }
+}

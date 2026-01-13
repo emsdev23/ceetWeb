@@ -1,0 +1,30 @@
+.ES {
+  background-image: url("../../assets/Images/ESbackimg.png");
+}
+.EScontent {
+  padding: 9rem 3rem;
+}
+.ESdetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media screen and (max-width: 991px) {
+  .EScontent {
+    padding: 10rem 1.3rem;
+  }
+  .ESdetails {
+    display: block;
+    /* justify-content: space-between;
+        align-items: center; */
+  }
+
+  .esimg1 {
+    width: 100%;
+  }
+
+  .esimg2 {
+    width: 100%;
+  }
+}
